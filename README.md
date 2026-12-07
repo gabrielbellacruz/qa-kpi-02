@@ -1,4 +1,4 @@
-# Meu App
+# QA KPI 2
 
 App de dados criado com o **Databricks Vibe Studio**: Databricks App (AppKit: React + Node.js),
 publicado por GitHub Actions com Databricks Asset Bundle.

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Meu App",
-    "slug": "vibe-app",
-    "area": "geral"
+    "name": "QA KPI 2",
+    "slug": "qa-kpi-02",
+    "area": "qa-e2e"
   },
   "apps": {
-    "dev": "vibe-app-dev",
-    "staging": "vibe-app-stg",
-    "prod": "vibe-app"
+    "dev": "qa-kpi-02-dev",
+    "staging": "qa-kpi-02-stg",
+    "prod": "qa-kpi-02"
   },
   "style": {
     "theme": "databricks",
